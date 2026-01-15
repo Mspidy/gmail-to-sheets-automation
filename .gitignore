@@ -1,0 +1,4 @@
+token.json
+credentials/
+*.log
+__pycache__/
